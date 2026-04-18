@@ -1,0 +1,16 @@
+id: cpp17
+display_name: C++17 (GCC 13)
+image: ghcr.io/onlinejudge/lang-cpp17:latest
+file_extension: .cpp
+compile_command:
+  - g++
+  - -std=gnu++17
+  - -O2
+  - -pipe
+  - -o
+  - main
+  - Main.cpp
+run_command:
+  - ./main
+cpu_limit_ms: 2000
+memory_limit_mb: 256

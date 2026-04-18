@@ -1,0 +1,12 @@
+id: java17
+display_name: Java 17
+image: ghcr.io/onlinejudge/lang-java17:latest
+file_extension: .java
+compile_command:
+  - javac
+  - Main.java
+run_command:
+  - java
+  - Main
+cpu_limit_ms: 3000
+memory_limit_mb: 512

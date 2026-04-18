@@ -1,0 +1,10 @@
+id: python3
+display_name: Python 3.13
+image: ghcr.io/onlinejudge/lang-python3:latest
+file_extension: .py
+compile_command: []
+run_command:
+  - python3
+  - Main.py
+cpu_limit_ms: 3000
+memory_limit_mb: 512
